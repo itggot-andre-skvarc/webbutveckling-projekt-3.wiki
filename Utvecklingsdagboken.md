@@ -1,3 +1,15 @@
+# 19/03/14
+ 
+# Det som gick bra
+Jag lyckades uppfylla mina lektion mål med att göra klart gridet och börja på min kundvagn!
+
+# Det som gick mindre bra
+Hade inga större problem förutom att jag gjorde ett slarv fler med mitt grid. Glömde skriva display grid så såg det inte!
+
+# Vad jag ska göra nästa 
+Göra klart kundvagnen, lägga in produkter och eventuellt börja styla sidan!
+
+
 # 19/03/07
  
 # Det som gick bra
