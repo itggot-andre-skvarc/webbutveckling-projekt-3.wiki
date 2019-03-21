@@ -1,3 +1,17 @@
+
+# 19/03/21
+ 
+# Det som gick bra
+Jag hann göra klart min kundvagn som jag ville ha den, nu är det bara styla den och lägga in en produkt i den!
+
+# Det som gick mindre bra
+Fick problem med mitt grid mot slutet av lektionen, när jag skulle lägga in mina produkter på sidan, för jag gjorde en ny class som skulle vara inne i mina divar i gridet, men när jag skulle styla dom så förstördes hela gridet...
+
+# Vad jag ska göra nästa 
+Fixa gridet lägga in flipflops på sidan, antagligen något fel med mina id taggar och den nya div classen jag gjorde. Efter det ska jag styla sidan och förhoppningsvis börja på desktop versionen!
+
+
+
 # 19/03/14
  
 # Det som gick bra
