@@ -1,3 +1,13 @@
+# 19/03/22
+ 
+# Det som gick bra
+Lycakdes lösa problemet med mitt grid, det var att jag hade glömt slut taggar på några divar!
+
+# Det som gick mindre bra
+Ingenting hann inte göra så mycket på stugan!
+
+# Vad jag ska göra nästa 
+Lägga in produkter på sidan styla den och börja på desktop!
 
 # 19/03/21
  
