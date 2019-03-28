@@ -1,5 +1,28 @@
 # 19/03/22
  
+# Vad blev jag stoltast över?
+Att jag hann klart med min mobil produkt sida
+
+# Vad var svårast ?
+Att komma igång med desktop! Jag hade svårt med tid för har inte möjlighet till att koda så mycket hemma, vilket gjorde det svårt efter lektionerna.
+
+# Vilka förutsättningar kom du göra?
+Göra klart hela sidan med desktop. Styla den ytligare. 
+
+
+# 19/03/28
+ 
+# Det som gick bra
+Hann lägga in produkterna på sidan och styla klart min produkt sida
+
+# Det som gick mindre bra
+Att jag hann inte klart med min sida :/
+
+# Vad jag ska göra nästa 
+Det finns inget nästa tillfälle
+
+# 19/03/22
+ 
 # Det som gick bra
 Lycakdes lösa problemet med mitt grid, det var att jag hade glömt slut taggar på några divar!
 
